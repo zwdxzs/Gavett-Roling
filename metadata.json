@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FluentFlow AI",
+  "description": "An intelligent English speaking practice application featuring daily scenarios, native polish, grammar correction, and an AI tutor with Chinese explanations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
